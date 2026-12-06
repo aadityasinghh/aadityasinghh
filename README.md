@@ -7,7 +7,7 @@
 
 - 👯 **I build web apps for you. Unless you want to, then let's collaborate.**
   
-- 🌱 I’m currently learning **Nest**
+- 🌱 I’m currently learning **Golang**
   
 - ⚡  Fun fact  **I don't always test my code, but when I do, I do it in production. (Just kidding... mostly)**
 
